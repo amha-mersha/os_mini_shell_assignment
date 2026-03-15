@@ -1,4 +1,5 @@
 # Lab 1 Report: Mini-shell v1
+## Amha Mersha
 
 ## Overview
 
