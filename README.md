@@ -1,4 +1,5 @@
 # myshell — Mini-shell v1
+## Amha Mersha
 
 A minimal Unix shell built with `fork()`, `exec()`, and `wait()`.
 
